@@ -1,0 +1,5 @@
+{
+  "ofs.lsp.enabled": true,
+  "ofs.format.enable": true,
+  "[ofs]": { "editor.formatOnSave": true }
+}
